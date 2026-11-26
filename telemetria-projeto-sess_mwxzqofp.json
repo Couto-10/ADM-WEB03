@@ -1,0 +1,7269 @@
+{
+  "schema": "BuscaWeb-Site-Telemetry",
+  "exportedAt": "2026-11-26T20:18:23.425Z",
+  "seoMeta": {
+    "title": "PCBuilder | Montar PC Gamer",
+    "metaDescription": "Guia visual e gratuito para iniciantes montarem seu PC gamer sem medo de errar. Verifique a compatibilidade das peças e controle seu orçamento.",
+    "canonical": "https://github.com/Couto-10",
+    "htmlLang": "pt-BR",
+    "hasViewport": true,
+    "h1Count": 1,
+    "h2Count": 3,
+    "h3Count": 6,
+    "totalImages": 0,
+    "imagesWithoutAlt": 0,
+    "hasSchemaJsonLd": true,
+    "ctaCount": 12,
+    "wordCount": 325
+  },
+  "eventos": [
+    {
+      "sessao": "sess_mwxx49uw",
+      "tipo": "page_view",
+      "timestamp": 1795719655401,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar — Cidade/UF"
+      }
+    },
+    {
+      "sessao": "sess_mwxx49uw",
+      "tipo": "time_on_section",
+      "timestamp": 1795719655544,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx49uw",
+      "tipo": "exit",
+      "timestamp": 1795719669779,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 14,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx4kzt",
+      "tipo": "page_view",
+      "timestamp": 1795719669833,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxx4kzt",
+      "tipo": "exit",
+      "timestamp": 1795719672120,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx4ms1",
+      "tipo": "page_view",
+      "timestamp": 1795719672145,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxx4ms1",
+      "tipo": "exit",
+      "timestamp": 1795719839111,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 167,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx87nj",
+      "tipo": "page_view",
+      "timestamp": 1795719839168,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxx87nj",
+      "tipo": "exit",
+      "timestamp": 1795719843927,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx8bc8",
+      "tipo": "page_view",
+      "timestamp": 1795719843944,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxx8bc8",
+      "tipo": "exit",
+      "timestamp": 1795719846267,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx8d5v",
+      "tipo": "page_view",
+      "timestamp": 1795719846308,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxx8d5v",
+      "tipo": "time_on_section",
+      "timestamp": 1795719865518,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx8d5v",
+      "tipo": "exit",
+      "timestamp": 1795719965330,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 119,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxax23",
+      "tipo": "page_view",
+      "timestamp": 1795719965403,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxxax23",
+      "tipo": "exit",
+      "timestamp": 1795719969297,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxb036",
+      "tipo": "page_view",
+      "timestamp": 1795719969330,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxxb036",
+      "tipo": "exit",
+      "timestamp": 1795719970295,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxb0uq",
+      "tipo": "page_view",
+      "timestamp": 1795719970322,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxxb0uq",
+      "tipo": "exit",
+      "timestamp": 1795719978279,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxb70z",
+      "tipo": "page_view",
+      "timestamp": 1795719978323,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxxb70z",
+      "tipo": "exit",
+      "timestamp": 1795719994453,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 16,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxbjhs",
+      "tipo": "page_view",
+      "timestamp": 1795719994480,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxxbjhs",
+      "tipo": "exit",
+      "timestamp": 1795720005036,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 11,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxbrns",
+      "tipo": "page_view",
+      "timestamp": 1795720005064,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxxbrns",
+      "tipo": "exit",
+      "timestamp": 1795720013953,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 9,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxbyje",
+      "tipo": "page_view",
+      "timestamp": 1795720013978,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxxbyje",
+      "tipo": "exit",
+      "timestamp": 1795720082326,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 68,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxdfaw",
+      "tipo": "page_view",
+      "timestamp": 1795720082360,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxxdfaw",
+      "tipo": "exit",
+      "timestamp": 1795720103002,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 21,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxdv97",
+      "tipo": "page_view",
+      "timestamp": 1795720103035,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Monte seu PC sem medo de errar"
+      }
+    },
+    {
+      "sessao": "sess_mwxxdv97",
+      "tipo": "exit",
+      "timestamp": 1795720153937,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 51,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxeyk2",
+      "tipo": "page_view",
+      "timestamp": 1795720153970,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxxeyk2",
+      "tipo": "time_on_section",
+      "timestamp": 1795720354555,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxeyk2",
+      "tipo": "exit",
+      "timestamp": 1795720677316,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 523,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "page_view",
+      "timestamp": 1795720735141,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "time_on_section",
+      "timestamp": 1795720735163,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "time_on_section",
+      "timestamp": 1795720736036,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 334,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "scroll",
+      "timestamp": 1795720736476,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 632,
+      "dados": {
+        "profundidade": 50
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "time_on_section",
+      "timestamp": 1795720736543,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 836,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "scroll",
+      "timestamp": 1795720737109,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1264,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "time_on_section",
+      "timestamp": 1795720737603,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 931,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "time_on_section",
+      "timestamp": 1795720737676,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 581,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "time_on_section",
+      "timestamp": 1795720738059,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 193,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxrezp",
+      "tipo": "exit",
+      "timestamp": 1795720826982,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 92,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxtdvs",
+      "tipo": "page_view",
+      "timestamp": 1795720827017,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxxtdvs",
+      "tipo": "exit",
+      "timestamp": 1795720834052,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxtjc6",
+      "tipo": "page_view",
+      "timestamp": 1795720834086,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxxtjc6",
+      "tipo": "exit",
+      "timestamp": 1795720835645,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxtkk2",
+      "tipo": "page_view",
+      "timestamp": 1795720835666,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxxtkk2",
+      "tipo": "exit",
+      "timestamp": 1795720838614,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxtmus",
+      "tipo": "page_view",
+      "timestamp": 1795720838644,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxxtmus",
+      "tipo": "exit",
+      "timestamp": 1795721360642,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 522,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy4tob",
+      "tipo": "page_view",
+      "timestamp": 1795721360700,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxy4tob",
+      "tipo": "exit",
+      "timestamp": 1795721450684,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 90,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy6r4v",
+      "tipo": "page_view",
+      "timestamp": 1795721450720,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxy6r4v",
+      "tipo": "exit",
+      "timestamp": 1795721475420,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 25,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy7a7s",
+      "tipo": "page_view",
+      "timestamp": 1795721475448,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxy7a7s",
+      "tipo": "exit",
+      "timestamp": 1795721622939,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 147,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyag36",
+      "tipo": "page_view",
+      "timestamp": 1795721623027,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyag36",
+      "tipo": "time_on_section",
+      "timestamp": 1795721632681,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyag36",
+      "tipo": "time_on_section",
+      "timestamp": 1795721641883,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 292,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 9
+      }
+    },
+    {
+      "sessao": "sess_mwxyag36",
+      "tipo": "time_on_section",
+      "timestamp": 1795721644332,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 249,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxyag36",
+      "tipo": "exit",
+      "timestamp": 1795721737286,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 114,
+        "scroll_max": 40
+      }
+    },
+    {
+      "sessao": "sess_mwxycw9q",
+      "tipo": "page_view",
+      "timestamp": 1795721737310,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxycw9q",
+      "tipo": "exit",
+      "timestamp": 1795721738994,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxycxlc",
+      "tipo": "page_view",
+      "timestamp": 1795721739025,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxycxlc",
+      "tipo": "time_on_section",
+      "timestamp": 1795721739777,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxycxlc",
+      "tipo": "exit",
+      "timestamp": 1795721779204,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 40,
+        "scroll_max": 16
+      }
+    },
+    {
+      "sessao": "sess_mwxydsnr",
+      "tipo": "page_view",
+      "timestamp": 1795721779288,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxydsnr",
+      "tipo": "time_on_section",
+      "timestamp": 1795721779302,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxydsnr",
+      "tipo": "exit",
+      "timestamp": 1795721784701,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "page_view",
+      "timestamp": 1795721784727,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "time_on_section",
+      "timestamp": 1795721787299,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "cta_click",
+      "timestamp": 1795721789691,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "track": "nav-conteudo",
+        "texto": "Sobre / Guia",
+        "x": 1002,
+        "y": 33
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "click",
+      "timestamp": 1795721789692,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1002,
+        "y": 33,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "scroll",
+      "timestamp": 1795721789803,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 320,
+      "dados": {
+        "profundidade": 25
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "time_on_section",
+      "timestamp": 1795721789805,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 320,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 3
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "scroll",
+      "timestamp": 1795721789903,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 627,
+      "dados": {
+        "profundidade": 50
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "cta_click",
+      "timestamp": 1795721791187,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 744,
+      "dados": {
+        "track": "nav-destaques",
+        "texto": "Destaques",
+        "x": 888,
+        "y": 38
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "click",
+      "timestamp": 1795721791187,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 744,
+      "dados": {
+        "x": 888,
+        "y": 38,
+        "scrollY": 744
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "time_on_section",
+      "timestamp": 1795721791270,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 579,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "time_on_section",
+      "timestamp": 1795721792309,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 223,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "time_on_section",
+      "timestamp": 1795721801059,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 286,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 9
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "time_on_section",
+      "timestamp": 1795721801409,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 219,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxydwuv",
+      "tipo": "exit",
+      "timestamp": 1795721810267,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 26,
+        "scroll_max": 59
+      }
+    },
+    {
+      "sessao": "sess_mwxyegku",
+      "tipo": "page_view",
+      "timestamp": 1795721810286,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyegku",
+      "tipo": "exit",
+      "timestamp": 1795721812266,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyei4c",
+      "tipo": "page_view",
+      "timestamp": 1795721812284,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyei4c",
+      "tipo": "exit",
+      "timestamp": 1795721815169,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyekd4",
+      "tipo": "page_view",
+      "timestamp": 1795721815192,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyekd4",
+      "tipo": "exit",
+      "timestamp": 1795721818567,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyemzk",
+      "tipo": "page_view",
+      "timestamp": 1795721818592,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyemzk",
+      "tipo": "time_on_section",
+      "timestamp": 1795721822339,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyemzk",
+      "tipo": "exit",
+      "timestamp": 1795721822551,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyeq2a",
+      "tipo": "page_view",
+      "timestamp": 1795721822579,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyeq2a",
+      "tipo": "time_on_section",
+      "timestamp": 1795721822596,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyeq2a",
+      "tipo": "exit",
+      "timestamp": 1795721887017,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 64,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyg3tl",
+      "tipo": "page_view",
+      "timestamp": 1795721887066,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyg3tl",
+      "tipo": "exit",
+      "timestamp": 1795721888648,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyg525",
+      "tipo": "page_view",
+      "timestamp": 1795721888670,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyg525",
+      "tipo": "time_on_section",
+      "timestamp": 1795721900634,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyg525",
+      "tipo": "exit",
+      "timestamp": 1795721912696,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 24,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxygnmc",
+      "tipo": "page_view",
+      "timestamp": 1795721912724,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxygnmc",
+      "tipo": "exit",
+      "timestamp": 1795721914730,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxygp6q",
+      "tipo": "page_view",
+      "timestamp": 1795721914754,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxygp6q",
+      "tipo": "exit",
+      "timestamp": 1795721916863,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxygqtx",
+      "tipo": "page_view",
+      "timestamp": 1795721916885,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxygqtx",
+      "tipo": "exit",
+      "timestamp": 1795721918146,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxygrtj",
+      "tipo": "page_view",
+      "timestamp": 1795721918167,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxygrtj",
+      "tipo": "exit",
+      "timestamp": 1795721919883,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxygt5v",
+      "tipo": "page_view",
+      "timestamp": 1795721919908,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxygt5v",
+      "tipo": "exit",
+      "timestamp": 1795721926647,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxygye0",
+      "tipo": "page_view",
+      "timestamp": 1795721926681,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxygye0",
+      "tipo": "exit",
+      "timestamp": 1795721928923,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyh05f",
+      "tipo": "page_view",
+      "timestamp": 1795721928964,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyh05f",
+      "tipo": "exit",
+      "timestamp": 1795721931529,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyh25b",
+      "tipo": "page_view",
+      "timestamp": 1795721931551,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyh25b",
+      "tipo": "exit",
+      "timestamp": 1795721935795,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyh5fy",
+      "tipo": "page_view",
+      "timestamp": 1795721935823,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyh5fy",
+      "tipo": "exit",
+      "timestamp": 1795721937762,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyh6yi",
+      "tipo": "page_view",
+      "timestamp": 1795721937787,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyh6yi",
+      "tipo": "exit",
+      "timestamp": 1795721939876,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyh8ln",
+      "tipo": "page_view",
+      "timestamp": 1795721939915,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyh8ln",
+      "tipo": "exit",
+      "timestamp": 1795721942179,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyhadd",
+      "tipo": "page_view",
+      "timestamp": 1795721942210,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyhadd",
+      "tipo": "exit",
+      "timestamp": 1795721944812,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyhceb",
+      "tipo": "page_view",
+      "timestamp": 1795721944835,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyhceb",
+      "tipo": "exit",
+      "timestamp": 1795721946478,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyhdok",
+      "tipo": "page_view",
+      "timestamp": 1795721946500,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyhdok",
+      "tipo": "time_on_section",
+      "timestamp": 1795721949088,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyhdok",
+      "tipo": "exit",
+      "timestamp": 1795721982505,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 36,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyi5hl",
+      "tipo": "page_view",
+      "timestamp": 1795721982538,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyi5hl",
+      "tipo": "exit",
+      "timestamp": 1795721984744,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyi77j",
+      "tipo": "page_view",
+      "timestamp": 1795721984768,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyi77j",
+      "tipo": "exit",
+      "timestamp": 1795721986077,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyi88j",
+      "tipo": "page_view",
+      "timestamp": 1795721986099,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyi88j",
+      "tipo": "exit",
+      "timestamp": 1795722003976,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 18,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyim24",
+      "tipo": "page_view",
+      "timestamp": 1795722004012,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyim24",
+      "tipo": "exit",
+      "timestamp": 1795722005430,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyin6d",
+      "tipo": "page_view",
+      "timestamp": 1795722005461,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyin6d",
+      "tipo": "exit",
+      "timestamp": 1795722007493,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyiorh",
+      "tipo": "page_view",
+      "timestamp": 1795722007517,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyiorh",
+      "tipo": "exit",
+      "timestamp": 1795722009876,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyiqlp",
+      "tipo": "page_view",
+      "timestamp": 1795722009902,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyiqlp",
+      "tipo": "exit",
+      "timestamp": 1795722014075,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyituc",
+      "tipo": "page_view",
+      "timestamp": 1795722014100,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyituc",
+      "tipo": "time_on_section",
+      "timestamp": 1795722023701,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyituc",
+      "tipo": "exit",
+      "timestamp": 1795722151793,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 138,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyls40",
+      "tipo": "page_view",
+      "timestamp": 1795722151824,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyls40",
+      "tipo": "exit",
+      "timestamp": 1795722156604,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxylvti",
+      "tipo": "page_view",
+      "timestamp": 1795722156630,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxylvti",
+      "tipo": "exit",
+      "timestamp": 1795722159535,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyly2v",
+      "tipo": "page_view",
+      "timestamp": 1795722159559,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyly2v",
+      "tipo": "exit",
+      "timestamp": 1795722161753,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxylzsj",
+      "tipo": "page_view",
+      "timestamp": 1795722161779,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxylzsj",
+      "tipo": "exit",
+      "timestamp": 1795722163257,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxym0yn",
+      "tipo": "page_view",
+      "timestamp": 1795722163296,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxym0yn",
+      "tipo": "exit",
+      "timestamp": 1795722184217,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 21,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxymh4j",
+      "tipo": "page_view",
+      "timestamp": 1795722184243,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxymh4j",
+      "tipo": "exit",
+      "timestamp": 1795722187417,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxymjld",
+      "tipo": "page_view",
+      "timestamp": 1795722187442,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxymjld",
+      "tipo": "exit",
+      "timestamp": 1795722190750,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxymm69",
+      "tipo": "page_view",
+      "timestamp": 1795722190785,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxymm69",
+      "tipo": "exit",
+      "timestamp": 1795722192884,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxymnt8",
+      "tipo": "page_view",
+      "timestamp": 1795722192909,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxymnt8",
+      "tipo": "exit",
+      "timestamp": 1795722197348,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxymr98",
+      "tipo": "page_view",
+      "timestamp": 1795722197372,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxymr98",
+      "tipo": "exit",
+      "timestamp": 1795722199833,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxymt6d",
+      "tipo": "page_view",
+      "timestamp": 1795722199861,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxymt6d",
+      "tipo": "exit",
+      "timestamp": 1795722204334,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxymwnb",
+      "tipo": "page_view",
+      "timestamp": 1795722204359,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxymwnb",
+      "tipo": "exit",
+      "timestamp": 1795722231451,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 27,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxynhkm",
+      "tipo": "page_view",
+      "timestamp": 1795722231478,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxynhkm",
+      "tipo": "exit",
+      "timestamp": 1795722235513,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxynkpe",
+      "tipo": "page_view",
+      "timestamp": 1795722235539,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxynkpe",
+      "tipo": "exit",
+      "timestamp": 1795722237432,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxynm6v",
+      "tipo": "page_view",
+      "timestamp": 1795722237463,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxynm6v",
+      "tipo": "exit",
+      "timestamp": 1795722238718,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxynn6w",
+      "tipo": "page_view",
+      "timestamp": 1795722238761,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxynn6w",
+      "tipo": "exit",
+      "timestamp": 1795722249257,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 10,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxynvb8",
+      "tipo": "page_view",
+      "timestamp": 1795722249284,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxynvb8",
+      "tipo": "time_on_section",
+      "timestamp": 1795722254925,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxynvb8",
+      "tipo": "exit",
+      "timestamp": 1795722267647,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 18,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyo9i3",
+      "tipo": "page_view",
+      "timestamp": 1795722267675,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyo9i3",
+      "tipo": "time_on_section",
+      "timestamp": 1795722292764,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyo9i3",
+      "tipo": "exit",
+      "timestamp": 1795722293286,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 26,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyotaq",
+      "tipo": "page_view",
+      "timestamp": 1795722293331,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyotaq",
+      "tipo": "time_on_section",
+      "timestamp": 1795722293344,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyotaq",
+      "tipo": "time_on_section",
+      "timestamp": 1795722294385,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 233,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxyotaq",
+      "tipo": "exit",
+      "timestamp": 1795722297549,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 24
+      }
+    },
+    {
+      "sessao": "sess_mwxyowl3",
+      "tipo": "page_view",
+      "timestamp": 1795722297591,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyowl3",
+      "tipo": "time_on_section",
+      "timestamp": 1795722297608,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyowl3",
+      "tipo": "scroll",
+      "timestamp": 1795722298029,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 312,
+      "dados": {
+        "profundidade": 25
+      }
+    },
+    {
+      "sessao": "sess_mwxyowl3",
+      "tipo": "time_on_section",
+      "timestamp": 1795722298703,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 576,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxyowl3",
+      "tipo": "time_on_section",
+      "timestamp": 1795722298870,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 236,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyowl3",
+      "tipo": "exit",
+      "timestamp": 1795722314979,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 17,
+        "scroll_max": 48
+      }
+    },
+    {
+      "sessao": "sess_mwxypa0v",
+      "tipo": "page_view",
+      "timestamp": 1795722315008,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxypa0v",
+      "tipo": "time_on_section",
+      "timestamp": 1795722317454,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxypa0v",
+      "tipo": "exit",
+      "timestamp": 1795722317769,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 16
+      }
+    },
+    {
+      "sessao": "sess_mwxypc6q",
+      "tipo": "page_view",
+      "timestamp": 1795722317812,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxypc6q",
+      "tipo": "time_on_section",
+      "timestamp": 1795722317832,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 200,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxypc6q",
+      "tipo": "time_on_section",
+      "timestamp": 1795722318885,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 236,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxypc6q",
+      "tipo": "exit",
+      "timestamp": 1795722329895,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 12,
+        "scroll_max": 24
+      }
+    },
+    {
+      "sessao": "sess_mwxyplj6",
+      "tipo": "page_view",
+      "timestamp": 1795722329923,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyplj6",
+      "tipo": "exit",
+      "timestamp": 1795722341693,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 12,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxypun4",
+      "tipo": "page_view",
+      "timestamp": 1795722341728,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxypun4",
+      "tipo": "exit",
+      "timestamp": 1795722345495,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxypxkl",
+      "tipo": "page_view",
+      "timestamp": 1795722345526,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxypxkl",
+      "tipo": "exit",
+      "timestamp": 1795722350760,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyq1mw",
+      "tipo": "page_view",
+      "timestamp": 1795722350792,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyq1mw",
+      "tipo": "exit",
+      "timestamp": 1795722363059,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 12,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyqb4e",
+      "tipo": "page_view",
+      "timestamp": 1795722363086,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyqb4e",
+      "tipo": "exit",
+      "timestamp": 1795722366809,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyqe0g",
+      "tipo": "page_view",
+      "timestamp": 1795722366832,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyqe0g",
+      "tipo": "exit",
+      "timestamp": 1795722374159,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyqjor",
+      "tipo": "page_view",
+      "timestamp": 1795722374187,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyqjor",
+      "tipo": "exit",
+      "timestamp": 1795722387058,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 13,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyqtn0",
+      "tipo": "page_view",
+      "timestamp": 1795722387084,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyqtn0",
+      "tipo": "exit",
+      "timestamp": 1795722388290,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyqul4",
+      "tipo": "page_view",
+      "timestamp": 1795722388312,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyqul4",
+      "tipo": "exit",
+      "timestamp": 1795722392207,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyqxlz",
+      "tipo": "page_view",
+      "timestamp": 1795722392231,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyqxlz",
+      "tipo": "exit",
+      "timestamp": 1795722393689,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyqyr2",
+      "tipo": "page_view",
+      "timestamp": 1795722393710,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyqyr2",
+      "tipo": "exit",
+      "timestamp": 1795722401623,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyr4vl",
+      "tipo": "page_view",
+      "timestamp": 1795722401650,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyr4vl",
+      "tipo": "exit",
+      "timestamp": 1795722405556,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyr7wt",
+      "tipo": "page_view",
+      "timestamp": 1795722405581,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyr7wt",
+      "tipo": "exit",
+      "timestamp": 1795722425922,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 20,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyrnmo",
+      "tipo": "page_view",
+      "timestamp": 1795722425952,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyrnmo",
+      "tipo": "exit",
+      "timestamp": 1795722429072,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyrq23",
+      "tipo": "page_view",
+      "timestamp": 1795722429099,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyrq23",
+      "tipo": "exit",
+      "timestamp": 1795722432223,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyrshk",
+      "tipo": "page_view",
+      "timestamp": 1795722432249,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyrshk",
+      "tipo": "exit",
+      "timestamp": 1795722435828,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyrval",
+      "tipo": "page_view",
+      "timestamp": 1795722435886,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyrval",
+      "tipo": "exit",
+      "timestamp": 1795722437505,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyrwk6",
+      "tipo": "page_view",
+      "timestamp": 1795722437526,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyrwk6",
+      "tipo": "exit",
+      "timestamp": 1795722441755,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyrzv5",
+      "tipo": "page_view",
+      "timestamp": 1795722441809,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyrzv5",
+      "tipo": "exit",
+      "timestamp": 1795722443455,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxys15p",
+      "tipo": "page_view",
+      "timestamp": 1795722443485,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxys15p",
+      "tipo": "exit",
+      "timestamp": 1795722447305,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxys453",
+      "tipo": "page_view",
+      "timestamp": 1795722447351,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxys453",
+      "tipo": "exit",
+      "timestamp": 1795722455554,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxysahn",
+      "tipo": "page_view",
+      "timestamp": 1795722455579,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxysahn",
+      "tipo": "exit",
+      "timestamp": 1795722465704,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 10,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxysibw",
+      "tipo": "page_view",
+      "timestamp": 1795722465740,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxysibw",
+      "tipo": "exit",
+      "timestamp": 1795722467024,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxysjck",
+      "tipo": "page_view",
+      "timestamp": 1795722467061,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxysjck",
+      "tipo": "exit",
+      "timestamp": 1795722470189,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxysls7",
+      "tipo": "page_view",
+      "timestamp": 1795722470215,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxysls7",
+      "tipo": "time_on_section",
+      "timestamp": 1795722477135,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxysls7",
+      "tipo": "exit",
+      "timestamp": 1795722511545,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 41,
+        "scroll_max": 23
+      }
+    },
+    {
+      "sessao": "sess_mwxythpo",
+      "tipo": "page_view",
+      "timestamp": 1795722511596,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxythpo",
+      "tipo": "exit",
+      "timestamp": 1795722515304,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxytklh",
+      "tipo": "page_view",
+      "timestamp": 1795722515334,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxytklh",
+      "tipo": "exit",
+      "timestamp": 1795722517534,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxytmba",
+      "tipo": "page_view",
+      "timestamp": 1795722517558,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxytmba",
+      "tipo": "exit",
+      "timestamp": 1795722521652,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxytpi0",
+      "tipo": "page_view",
+      "timestamp": 1795722521688,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxytpi0",
+      "tipo": "exit",
+      "timestamp": 1795722525485,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxytsg6",
+      "tipo": "page_view",
+      "timestamp": 1795722525510,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxytsg6",
+      "tipo": "exit",
+      "timestamp": 1795722528968,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxytv4v",
+      "tipo": "page_view",
+      "timestamp": 1795722528992,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxytv4v",
+      "tipo": "exit",
+      "timestamp": 1795722579864,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 51,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyuyes",
+      "tipo": "page_view",
+      "timestamp": 1795722579892,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyuyes",
+      "tipo": "time_on_section",
+      "timestamp": 1795722581038,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyuyes",
+      "tipo": "exit",
+      "timestamp": 1795722592565,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 13,
+        "scroll_max": 23
+      }
+    },
+    {
+      "sessao": "sess_mwxyv87l",
+      "tipo": "page_view",
+      "timestamp": 1795722592593,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyv87l",
+      "tipo": "exit",
+      "timestamp": 1795722602497,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 10,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyvfvp",
+      "tipo": "page_view",
+      "timestamp": 1795722602533,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyvfvp",
+      "tipo": "exit",
+      "timestamp": 1795722613238,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 11,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyvo6u",
+      "tipo": "page_view",
+      "timestamp": 1795722613303,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyvo6u",
+      "tipo": "exit",
+      "timestamp": 1795722620497,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyvtrg",
+      "tipo": "page_view",
+      "timestamp": 1795722620525,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyvtrg",
+      "tipo": "exit",
+      "timestamp": 1795722632880,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 12,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyw3bf",
+      "tipo": "page_view",
+      "timestamp": 1795722632907,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyw3bf",
+      "tipo": "exit",
+      "timestamp": 1795722640889,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyw9id",
+      "tipo": "page_view",
+      "timestamp": 1795722640934,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyw9id",
+      "tipo": "exit",
+      "timestamp": 1795722652607,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 12,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxywijx",
+      "tipo": "page_view",
+      "timestamp": 1795722652654,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxywijx",
+      "tipo": "exit",
+      "timestamp": 1795722653995,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxywjlv",
+      "tipo": "page_view",
+      "timestamp": 1795722654020,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxywjlv",
+      "tipo": "exit",
+      "timestamp": 1795722661345,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxywpa2",
+      "tipo": "page_view",
+      "timestamp": 1795722661371,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxywpa2",
+      "tipo": "exit",
+      "timestamp": 1795722673901,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 13,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxywyze",
+      "tipo": "page_view",
+      "timestamp": 1795722673947,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxywyze",
+      "tipo": "time_on_section",
+      "timestamp": 1795722685088,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxywyze",
+      "tipo": "exit",
+      "timestamp": 1795722692859,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 19,
+        "scroll_max": 23
+      }
+    },
+    {
+      "sessao": "sess_mwxyxdlz",
+      "tipo": "page_view",
+      "timestamp": 1795722692903,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyxdlz",
+      "tipo": "time_on_section",
+      "timestamp": 1795722692920,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyxdlz",
+      "tipo": "exit",
+      "timestamp": 1795722695660,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 23
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "page_view",
+      "timestamp": 1795722695687,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "time_on_section",
+      "timestamp": 1795722753829,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "scroll",
+      "timestamp": 1795722754381,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 324,
+      "dados": {
+        "profundidade": 25
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "time_on_section",
+      "timestamp": 1795722774480,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 824,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 21
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "scroll",
+      "timestamp": 1795722776146,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1275,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "time_on_section",
+      "timestamp": 1795722776630,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 940,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "time_on_section",
+      "timestamp": 1795722777479,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 591,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "time_on_section",
+      "timestamp": 1795722820510,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 236,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 43
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "time_on_section",
+      "timestamp": 1795722919990,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 267,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 99
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "time_on_section",
+      "timestamp": 1795722990898,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 277,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 71
+      }
+    },
+    {
+      "sessao": "sess_mwxyxfra",
+      "tipo": "exit",
+      "timestamp": 1795723024060,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 328,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxz4h5v",
+      "tipo": "page_view",
+      "timestamp": 1795723024100,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz4h5v",
+      "tipo": "exit",
+      "timestamp": 1795723025468,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz4i8k",
+      "tipo": "page_view",
+      "timestamp": 1795723025493,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz4i8k",
+      "tipo": "time_on_section",
+      "timestamp": 1795723029608,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz4i8k",
+      "tipo": "exit",
+      "timestamp": 1795723057097,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 32,
+        "scroll_max": 23
+      }
+    },
+    {
+      "sessao": "sess_mwxz56o4",
+      "tipo": "page_view",
+      "timestamp": 1795723057157,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz56o4",
+      "tipo": "exit",
+      "timestamp": 1795723061076,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz59pn",
+      "tipo": "page_view",
+      "timestamp": 1795723061100,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz59pn",
+      "tipo": "exit",
+      "timestamp": 1795723062792,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz5b19",
+      "tipo": "page_view",
+      "timestamp": 1795723062814,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz5b19",
+      "tipo": "exit",
+      "timestamp": 1795723072476,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 10,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz5iic",
+      "tipo": "page_view",
+      "timestamp": 1795723072501,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz5iic",
+      "tipo": "exit",
+      "timestamp": 1795723079044,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz5nl0",
+      "tipo": "page_view",
+      "timestamp": 1795723079077,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz5nl0",
+      "tipo": "exit",
+      "timestamp": 1795723082693,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz5qf4",
+      "tipo": "page_view",
+      "timestamp": 1795723082753,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz5qf4",
+      "tipo": "exit",
+      "timestamp": 1795723085720,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz5sr3",
+      "tipo": "page_view",
+      "timestamp": 1795723085776,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz5sr3",
+      "tipo": "exit",
+      "timestamp": 1795723093191,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz5yht",
+      "tipo": "page_view",
+      "timestamp": 1795723093218,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz5yht",
+      "tipo": "exit",
+      "timestamp": 1795723152001,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 59,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz77vb",
+      "tipo": "page_view",
+      "timestamp": 1795723152024,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz77vb",
+      "tipo": "exit",
+      "timestamp": 1795723154838,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz7a28",
+      "tipo": "page_view",
+      "timestamp": 1795723154864,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz7a28",
+      "tipo": "exit",
+      "timestamp": 1795723156581,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz7bf0",
+      "tipo": "page_view",
+      "timestamp": 1795723156620,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz7bf0",
+      "tipo": "exit",
+      "timestamp": 1795723157656,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz7chq",
+      "tipo": "page_view",
+      "timestamp": 1795723158014,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz7chq",
+      "tipo": "exit",
+      "timestamp": 1795723160738,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz7em2",
+      "tipo": "page_view",
+      "timestamp": 1795723160762,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz7em2",
+      "tipo": "exit",
+      "timestamp": 1795723163652,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz7gvv",
+      "tipo": "page_view",
+      "timestamp": 1795723163707,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz7gvv",
+      "tipo": "exit",
+      "timestamp": 1795723172354,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 9,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz7nks",
+      "tipo": "page_view",
+      "timestamp": 1795723172381,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz7nks",
+      "tipo": "exit",
+      "timestamp": 1795723175469,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz7pzb",
+      "tipo": "page_view",
+      "timestamp": 1795723175496,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz7pzb",
+      "tipo": "exit",
+      "timestamp": 1795723180724,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz7u1f",
+      "tipo": "page_view",
+      "timestamp": 1795723180755,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz7u1f",
+      "tipo": "exit",
+      "timestamp": 1795723189130,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz80jh",
+      "tipo": "page_view",
+      "timestamp": 1795723189181,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz80jh",
+      "tipo": "exit",
+      "timestamp": 1795723192803,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz83cs",
+      "tipo": "page_view",
+      "timestamp": 1795723192829,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz83cs",
+      "tipo": "exit",
+      "timestamp": 1795723196420,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz865a",
+      "tipo": "page_view",
+      "timestamp": 1795723196446,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz865a",
+      "tipo": "exit",
+      "timestamp": 1795723201603,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz8a58",
+      "tipo": "page_view",
+      "timestamp": 1795723201629,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz8a58",
+      "tipo": "exit",
+      "timestamp": 1795723205687,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz8daq",
+      "tipo": "page_view",
+      "timestamp": 1795723205715,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz8daq",
+      "tipo": "exit",
+      "timestamp": 1795723210252,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz8gtf",
+      "tipo": "page_view",
+      "timestamp": 1795723210276,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz8gtf",
+      "tipo": "exit",
+      "timestamp": 1795723213702,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz8jhe",
+      "tipo": "page_view",
+      "timestamp": 1795723213731,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz8jhe",
+      "tipo": "exit",
+      "timestamp": 1795723224518,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 11,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz8rtt",
+      "tipo": "page_view",
+      "timestamp": 1795723224545,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz8rtt",
+      "tipo": "exit",
+      "timestamp": 1795723227745,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 23
+      }
+    },
+    {
+      "sessao": "sess_mwxz8ube",
+      "tipo": "page_view",
+      "timestamp": 1795723227771,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz8ube",
+      "tipo": "time_on_section",
+      "timestamp": 1795723228225,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 306,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz8ube",
+      "tipo": "scroll",
+      "timestamp": 1795723228258,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 323,
+      "dados": {
+        "profundidade": 25
+      }
+    },
+    {
+      "sessao": "sess_mwxz8ube",
+      "tipo": "time_on_section",
+      "timestamp": 1795723229758,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 830,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxz8ube",
+      "tipo": "time_on_section",
+      "timestamp": 1795723230308,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 796,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxz8ube",
+      "tipo": "exit",
+      "timestamp": 1795723250409,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 23,
+        "scroll_max": 69
+      }
+    },
+    {
+      "sessao": "sess_mwxz9btf",
+      "tipo": "page_view",
+      "timestamp": 1795723250451,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz9btf",
+      "tipo": "exit",
+      "timestamp": 1795723266666,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 16,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz9ocl",
+      "tipo": "page_view",
+      "timestamp": 1795723266693,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz9ocl",
+      "tipo": "exit",
+      "timestamp": 1795723268735,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz9q0c",
+      "tipo": "page_view",
+      "timestamp": 1795723268845,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz9q0c",
+      "tipo": "exit",
+      "timestamp": 1795723270228,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz9r3k",
+      "tipo": "page_view",
+      "timestamp": 1795723270256,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz9r3k",
+      "tipo": "exit",
+      "timestamp": 1795723274431,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz9ucb",
+      "tipo": "page_view",
+      "timestamp": 1795723274460,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz9ucb",
+      "tipo": "exit",
+      "timestamp": 1795723278766,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxz9xoo",
+      "tipo": "page_view",
+      "timestamp": 1795723278792,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxz9xoo",
+      "tipo": "exit",
+      "timestamp": 1795723308764,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 30,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzaku4",
+      "tipo": "page_view",
+      "timestamp": 1795723308797,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzaku4",
+      "tipo": "exit",
+      "timestamp": 1795723311048,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzamli",
+      "tipo": "page_view",
+      "timestamp": 1795723311079,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzamli",
+      "tipo": "exit",
+      "timestamp": 1795723315865,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzaqbd",
+      "tipo": "page_view",
+      "timestamp": 1795723315899,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzaqbd",
+      "tipo": "exit",
+      "timestamp": 1795723323414,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzaw59",
+      "tipo": "page_view",
+      "timestamp": 1795723323453,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzaw59",
+      "tipo": "exit",
+      "timestamp": 1795723324932,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzaxb2",
+      "tipo": "page_view",
+      "timestamp": 1795723324958,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzaxb2",
+      "tipo": "exit",
+      "timestamp": 1795723342719,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 18,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzbb1j",
+      "tipo": "page_view",
+      "timestamp": 1795723342760,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzbb1j",
+      "tipo": "exit",
+      "timestamp": 1795723349445,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzbg7z",
+      "tipo": "page_view",
+      "timestamp": 1795723349472,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzbg7z",
+      "tipo": "exit",
+      "timestamp": 1795723426359,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 77,
+        "scroll_max": 53
+      }
+    },
+    {
+      "sessao": "sess_mwxzd3lb",
+      "tipo": "page_view",
+      "timestamp": 1795723426415,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzd3lb",
+      "tipo": "exit",
+      "timestamp": 1795723435659,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 9,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzdaqw",
+      "tipo": "page_view",
+      "timestamp": 1795723435688,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzdaqw",
+      "tipo": "exit",
+      "timestamp": 1795723455007,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 19,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzdpod",
+      "tipo": "page_view",
+      "timestamp": 1795723455038,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzdpod",
+      "tipo": "exit",
+      "timestamp": 1795723460887,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 6,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzdu7o",
+      "tipo": "page_view",
+      "timestamp": 1795723460916,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzdu7o",
+      "tipo": "exit",
+      "timestamp": 1795723463174,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzdvz4",
+      "tipo": "page_view",
+      "timestamp": 1795723463201,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzdvz4",
+      "tipo": "exit",
+      "timestamp": 1795723473872,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 11,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxze48e",
+      "tipo": "page_view",
+      "timestamp": 1795723473903,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxze48e",
+      "tipo": "exit",
+      "timestamp": 1795723485289,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 11,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzed1f",
+      "tipo": "page_view",
+      "timestamp": 1795723485316,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzed1f",
+      "tipo": "exit",
+      "timestamp": 1795723502622,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 17,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzeqex",
+      "tipo": "page_view",
+      "timestamp": 1795723502650,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzeqex",
+      "tipo": "exit",
+      "timestamp": 1795723507073,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzetul",
+      "tipo": "page_view",
+      "timestamp": 1795723507101,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzetul",
+      "tipo": "exit",
+      "timestamp": 1795723509586,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzevtx",
+      "tipo": "page_view",
+      "timestamp": 1795723509669,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzevtx",
+      "tipo": "exit",
+      "timestamp": 1795723517651,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzf20u",
+      "tipo": "page_view",
+      "timestamp": 1795723517695,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzf20u",
+      "tipo": "exit",
+      "timestamp": 1795723520204,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzf3z8",
+      "tipo": "page_view",
+      "timestamp": 1795723520229,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzf3z8",
+      "tipo": "exit",
+      "timestamp": 1795723522789,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzf5z2",
+      "tipo": "page_view",
+      "timestamp": 1795723522814,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzf5z2",
+      "tipo": "exit",
+      "timestamp": 1795723534869,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 12,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzffbs",
+      "tipo": "page_view",
+      "timestamp": 1795723534937,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzffbs",
+      "tipo": "exit",
+      "timestamp": 1795723535883,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzfg2z",
+      "tipo": "page_view",
+      "timestamp": 1795723535916,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzfg2z",
+      "tipo": "exit",
+      "timestamp": 1795723537507,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzfhbz",
+      "tipo": "page_view",
+      "timestamp": 1795723537535,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzfhbz",
+      "tipo": "exit",
+      "timestamp": 1795723548668,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 11,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzfpxz",
+      "tipo": "page_view",
+      "timestamp": 1795723548696,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzfpxz",
+      "tipo": "exit",
+      "timestamp": 1795723640249,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 92,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzhomq",
+      "tipo": "page_view",
+      "timestamp": 1795723640307,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzhomq",
+      "tipo": "exit",
+      "timestamp": 1795723642270,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzhq6g",
+      "tipo": "page_view",
+      "timestamp": 1795723642312,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzhq6g",
+      "tipo": "exit",
+      "timestamp": 1795723662616,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 20,
+        "scroll_max": 53
+      }
+    },
+    {
+      "sessao": "sess_mwxzi5ve",
+      "tipo": "page_view",
+      "timestamp": 1795723662650,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzi5ve",
+      "tipo": "exit",
+      "timestamp": 1795723668793,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 6,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxziant",
+      "tipo": "page_view",
+      "timestamp": 1795723668858,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxziant",
+      "tipo": "exit",
+      "timestamp": 1795723675182,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 6,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzifo1",
+      "tipo": "page_view",
+      "timestamp": 1795723675346,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzifo1",
+      "tipo": "exit",
+      "timestamp": 1795723676330,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzigg8",
+      "tipo": "page_view",
+      "timestamp": 1795723676360,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzigg8",
+      "tipo": "exit",
+      "timestamp": 1795723685963,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 10,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzinvq",
+      "tipo": "page_view",
+      "timestamp": 1795723685991,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzinvq",
+      "tipo": "exit",
+      "timestamp": 1795723688496,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzipu1",
+      "tipo": "page_view",
+      "timestamp": 1795723688522,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzipu1",
+      "tipo": "exit",
+      "timestamp": 1795723767211,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 79,
+        "scroll_max": 53
+      }
+    },
+    {
+      "sessao": "sess_mwxzkekn",
+      "tipo": "page_view",
+      "timestamp": 1795723767241,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzkekn",
+      "tipo": "exit",
+      "timestamp": 1795723769925,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzkgnz",
+      "tipo": "page_view",
+      "timestamp": 1795723769952,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzkgnz",
+      "tipo": "exit",
+      "timestamp": 1795723774742,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzkkdq",
+      "tipo": "page_view",
+      "timestamp": 1795723774767,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzkkdq",
+      "tipo": "exit",
+      "timestamp": 1795723779975,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzkof4",
+      "tipo": "page_view",
+      "timestamp": 1795723780001,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzkof4",
+      "tipo": "exit",
+      "timestamp": 1795723788542,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 9,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzkv14",
+      "tipo": "page_view",
+      "timestamp": 1795723788569,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzkv14",
+      "tipo": "exit",
+      "timestamp": 1795723789792,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzkvzr",
+      "tipo": "page_view",
+      "timestamp": 1795723789816,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzkvzr",
+      "tipo": "exit",
+      "timestamp": 1795723790993,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzkwx7",
+      "tipo": "page_view",
+      "timestamp": 1795723791019,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzkwx7",
+      "tipo": "exit",
+      "timestamp": 1795723792808,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzkybl",
+      "tipo": "page_view",
+      "timestamp": 1795723792833,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzkybl",
+      "tipo": "exit",
+      "timestamp": 1795723801707,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 9,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzl573",
+      "tipo": "page_view",
+      "timestamp": 1795723801744,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzl573",
+      "tipo": "exit",
+      "timestamp": 1795723806407,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzl8td",
+      "tipo": "page_view",
+      "timestamp": 1795723806434,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzl8td",
+      "tipo": "exit",
+      "timestamp": 1795723809824,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzlbgb",
+      "tipo": "page_view",
+      "timestamp": 1795723809852,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzlbgb",
+      "tipo": "exit",
+      "timestamp": 1795723832807,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 23,
+        "scroll_max": 53
+      }
+    },
+    {
+      "sessao": "sess_mwxzlt72",
+      "tipo": "page_view",
+      "timestamp": 1795723832846,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzlt72",
+      "tipo": "exit",
+      "timestamp": 1795723849506,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 17,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzm62m",
+      "tipo": "page_view",
+      "timestamp": 1795723849534,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzm62m",
+      "tipo": "exit",
+      "timestamp": 1795723856139,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzmb6v",
+      "tipo": "page_view",
+      "timestamp": 1795723856168,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzmb6v",
+      "tipo": "exit",
+      "timestamp": 1795723868889,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 13,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzml15",
+      "tipo": "page_view",
+      "timestamp": 1795723868922,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzml15",
+      "tipo": "exit",
+      "timestamp": 1795723870950,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "page_view",
+      "timestamp": 1795723871015,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 700,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "time_on_section",
+      "timestamp": 1795723877245,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 846,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "scroll",
+      "timestamp": 1795723877344,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 992,
+      "dados": {
+        "profundidade": 75
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "click",
+      "timestamp": 1795723880369,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1200,
+      "dados": {
+        "x": 833,
+        "y": 320,
+        "scrollY": 1200
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "click",
+      "timestamp": 1795723880937,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1200,
+      "dados": {
+        "x": 833,
+        "y": 320,
+        "scrollY": 1200
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "click",
+      "timestamp": 1795723899761,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1200,
+      "dados": {
+        "x": 1165,
+        "y": 245,
+        "scrollY": 1200
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "time_on_section",
+      "timestamp": 1795723900227,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 935,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 23
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "time_on_section",
+      "timestamp": 1795723900311,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 605,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "time_on_section",
+      "timestamp": 1795723901428,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 172,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "click",
+      "timestamp": 1795723903913,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 841,
+        "y": 455,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "time_on_section",
+      "timestamp": 1795724037505,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 272,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 136
+      }
+    },
+    {
+      "sessao": "sess_mwxzmmnb",
+      "tipo": "exit",
+      "timestamp": 1795724049279,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 600,
+      "dados": {
+        "duracao_total_s": 178,
+        "scroll_max": 98
+      }
+    },
+    {
+      "sessao": "sess_mwxzqg7z",
+      "tipo": "page_view",
+      "timestamp": 1795724049314,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 600,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzqg7z",
+      "tipo": "exit",
+      "timestamp": 1795724057978,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 600,
+      "dados": {
+        "duracao_total_s": 9,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzqmxh",
+      "tipo": "page_view",
+      "timestamp": 1795724058006,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 600,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzqmxh",
+      "tipo": "exit",
+      "timestamp": 1795724059924,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 600,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzqofp",
+      "tipo": "page_view",
+      "timestamp": 1795724059958,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 600,
+      "dados": {
+        "titulo": "PCBuilder | Montar PC Gamer"
+      }
+    },
+    {
+      "sessao": "sess_mwxzqofp",
+      "tipo": "time_on_section",
+      "timestamp": 1795724132467,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 600,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzqofp",
+      "tipo": "time_on_section",
+      "timestamp": 1795724133082,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 313,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxzqofp",
+      "tipo": "time_on_section",
+      "timestamp": 1795724136182,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 272,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 3
+      }
+    },
+    {
+      "sessao": "sess_mwxzqofp",
+      "tipo": "time_on_section",
+      "timestamp": 1795724138516,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 852,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxzqofp",
+      "tipo": "click",
+      "timestamp": 1795724148697,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1200,
+      "dados": {
+        "x": 638,
+        "y": 335,
+        "scrollY": 1200
+      }
+    },
+    {
+      "sessao": "sess_mwxzqofp",
+      "tipo": "time_on_section",
+      "timestamp": 1795724160541,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 986,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 22
+      }
+    },
+    {
+      "sessao": "sess_mwxzqofp",
+      "tipo": "time_on_section",
+      "timestamp": 1795724160631,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 615,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzqofp",
+      "tipo": "time_on_section",
+      "timestamp": 1795724160997,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 180,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    }
+  ]
+}
